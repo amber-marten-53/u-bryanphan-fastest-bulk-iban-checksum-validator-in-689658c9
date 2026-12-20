@@ -25,6 +25,7 @@ node main.ts
 - Checks the leading two ASCII letters and check digits first, then folds the first four characters through the same mod-97 table after length and character-set validation.
 - Writes fixed byte sequences into a single `allocUnsafe` output buffer with `Buffer.set` and truncates it to the produced length.
 - Performs a small fixed warm-up across every branch before scanning the real input, avoiding V8 eager deoptimizations on cold keyed stores.
+- Uses no third-party packages or network access; the repository size stays well within the 1 MiB cap.
 
 ## License
 
